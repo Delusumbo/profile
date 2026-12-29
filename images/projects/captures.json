@@ -1,0 +1,74 @@
+[
+  {
+    "id": "miter",
+    "url": "https://miter.org/",
+    "title": "Miter | Home",
+    "file": "images/projects/miter.jpg",
+    "capturedAt": "2026-12-28T11:29:13.680Z",
+    "status": "captured",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    }
+  },
+  {
+    "id": "afrikculture",
+    "url": "https://afrikculture.com/",
+    "title": "AfrikCulture | Connect, Discover & Build Community",
+    "file": "images/projects/afrikculture.jpg",
+    "capturedAt": "2026-12-28T11:29:02.839Z",
+    "status": "captured",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    }
+  },
+  {
+    "id": "dualscope",
+    "url": "https://dualscopechecks.com/",
+    "title": "Dualscope Background Checks Limited | Risk Intelligence & Vetting Solutions",
+    "file": "images/projects/dualscope.jpg",
+    "capturedAt": "2026-12-28T11:19:34.016Z",
+    "status": "captured",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    }
+  },
+  {
+    "id": "openhouse",
+    "url": "https://openhousenigeriaproperty.com/",
+    "title": "Real Estate & Property in Nigeria for Sale and Rent - OpenHouse Nigeria Property",
+    "file": "images/projects/openhouse.jpg",
+    "capturedAt": "2026-12-28T11:19:36.779Z",
+    "status": "captured",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    }
+  },
+  {
+    "id": "medcourt",
+    "url": "https://medcourtng.com/",
+    "title": "Medcourt Support Services | Medical Equipment Suppliers in Nigeria & Lagos",
+    "file": "images/projects/medcourt.jpg",
+    "capturedAt": "2026-12-28T11:19:51.328Z",
+    "status": "captured",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    }
+  },
+  {
+    "id": "wonderwheels",
+    "url": "https://wonderwheelsng.com/",
+    "title": "Automobile Sales and Services in Lagos | Car Dealers in Lagos",
+    "file": "images/projects/wonderwheels.jpg",
+    "capturedAt": "2026-12-28T11:19:44.600Z",
+    "status": "captured",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    }
+  }
+]
